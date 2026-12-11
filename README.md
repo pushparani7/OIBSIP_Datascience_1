@@ -350,25 +350,8 @@ Contributions are welcome! Here's how to contribute:
 👤 Author
 PUSHPARANI.B
 Oasis Internship - Machine Learning Project
-https://www.linkedin.com/in/pushparani-b-839208337 https://github.com/pushparani7/
+(https://www.linkedin.com/in/pushparanib/) https://github.com/pushparani7/
 
-🤝 Contributing
-Contributions are welcome! Feel free to:
-
-Fork the repository
-Create a feature branch
-Submit a pull request
-📧 Contact & Support
-For questions or suggestions:
-
-Email: pushparanib7@gmail.com
-Connect on LinkedIn : https://www.linkedin.com/in/pushparani-b-839208337
-🙏 Acknowledgments
-Oasis Internship Program for the learning opportunity
-Scikit-learn documentation for excellent resources
-Data science community for inspiration and guidance
-
-⭐ If you found this helpful, please star the repository!
 
 
 
